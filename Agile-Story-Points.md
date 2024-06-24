@@ -1,5 +1,3 @@
-# Agile Story Points
-
 Fibonacci story points are a way to estimate the effort required to complete a task in agile project management. The Fibonacci sequence (1, 2, 3, 5, 8, 13, 21, etc.) is used because it reflects the uncertainty and complexity of tasks as they increase in size. Here’s how you can approximate the time associated with Fibonacci story points in the context of a 2-week sprint:
 Approximation of Fibonacci Story Points to Time
 1 Story Point:
