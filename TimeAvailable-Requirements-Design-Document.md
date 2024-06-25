@@ -7,13 +7,15 @@ As a developer I need a component that allows me to display information related 
 ## Requirements
 the following are the properties to be expected.
 
-`data: [`
-  `{`
-    `title: string;`
-    `timeUsed: number;`
-    `timeRemaining: number;`
-  `}`
-`];`
+```
+data: [
+  {
+    title: string;
+    timeUsed: number;
+    timeRemaining: number;
+  }
+];
+```
 
 ```
 <TimeAvailable data={data} />
