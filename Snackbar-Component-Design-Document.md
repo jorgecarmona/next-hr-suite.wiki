@@ -4,10 +4,12 @@ As a developer I need a SnackBar component that allows me to display brief, info
 ### Design
 ## **Basics**
 
-![image](https://github.com/user-attachments/assets/01464482-ecaf-4958-a26a-c48e9df98643)
+![image](https://github.com/user-attachments/assets/d09bdbe5-929f-4412-bdc4-048afd70d894)
+![image](https://github.com/user-attachments/assets/3dcd47f9-a5ac-43d3-a7ac-9b8da41af3e4)
+
 ## **Alerts**
 
-![image](https://github.com/user-attachments/assets/7cb18462-aa60-4a2a-a9f9-3e5c6b6be2a0)
+![image](https://github.com/user-attachments/assets/f9a3057e-832f-451f-aa9b-9e1242762cfc)
 
  
 **The following are the properties to be exposed:**
