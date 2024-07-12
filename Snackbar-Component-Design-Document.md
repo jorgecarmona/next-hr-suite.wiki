@@ -14,12 +14,10 @@ As a developer I need a SnackBar component that allows me to display brief, info
  
 **The following are the properties to be exposed:**
 
-* Type: default | alert
+* type: default | alert
 * severity: success | info | warning | error
     > Default Value: info
-* Options: success |info | warning | error | message 
+* message: string
     > Default Value: ""
 
-
-`<Snackbar .../>`
 `<Snackbar type="alert" severity="success" message="This is snackbar"/>`
