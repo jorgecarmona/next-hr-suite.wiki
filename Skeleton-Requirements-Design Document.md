@@ -3,14 +3,14 @@
 As a developer I need a skeleton component that allows me to improve the user experience by providing visual feedback during data loading. 
 
 ## Some of the key benefits are: 
-**Enhanced User Experience** – Skeleton can provide users with a clear indication that content is being loaded, reassuring them that the application is responsive and working. Using placeholders(skeleton) in the layout of the actual content helps them understand what to expect when the data loads.
+**Enhanced User Experience** – Skeletons can provide users with a clear indication that content is being loaded, reassuring them that the application is responsive and working. Using placeholders (skeleton) in the layout of the actual content helps them understand what to expect when the data loads.
 
 **Reduce Perceived Load Time** – Skeletons help users remain engaged with the application making it visually appealing even during data fetching. They also make the transition from loading state to displaying data seamless, creating a smoother user experience.
 
 ### Improved Development Process
 **Design consistency** - Skeletons maintain the layout's structure during loading, helping to keep the interface stable and visually consistent. And can be used as placeholders during the development phase, allowing designers to see the expected layout even before the actual data is integrated.
 
-**Simplified State Management** - Skeletons provide a simple way to manage loading states without the need for custom loading indicators or spinners, reducing development time and effort 
+**Simplified State Management** - Skeletons provide a simple way to manage loading states without the need for custom loading indicators or spinners, reducing development time and effort.
 
 # Design
 
