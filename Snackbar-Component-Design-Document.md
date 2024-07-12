@@ -1,5 +1,5 @@
-### Problem Stament
-As a developer I need a SnackBar component that allows me to display brief, informative messages to users. It supports different types, severities, and messages to suit various notification needs.
+# Problem Statement
+As a developer I need a SnackBar component that allows me to display brief, informative messages to users. It supports different types, severities, and messages to suit various notification needs. The Snackbar component appears temporarily and floats above the UI to provide users with (non-critical) updates on an app's processes.
 
 ### Design
 ## **Basics**
@@ -16,17 +16,10 @@ As a developer I need a SnackBar component that allows me to display brief, info
 
 * Type: default | alert
 * severity: success | info | warning | error
-    Default Value: info
-* Options:
-    success: For successful operations or confirmations.
-    info: For general information.
-    warning: For warnings about potential issues.
-    error: For error messages or failed operations.
-* message: string
-    Default Value: ""
+    > Default Value: info
+* Options: success |info | warning | error | message 
+    > Default Value: ""
 
-`
-<Snackbar .../>
 
-<Snackbar type="alert" severity="success" message="This is snackbar"/>
-`
+`<Snackbar .../>`
+`<Snackbar type="alert" severity="success" message="This is snackbar"/>`
