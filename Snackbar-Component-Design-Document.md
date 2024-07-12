@@ -24,3 +24,9 @@ As a developer I need a SnackBar component that allows me to display brief, info
     error: For error messages or failed operations.
 * message: string
     Default Value: ""
+
+`
+<Snackbar .../>
+
+<Snackbar type="alert" severity="success" message="This is snackbar"/>
+`
