@@ -1,4 +1,4 @@
-# Snackbar Component Design Document
+# Problem Stament
 As a developer I need a SnackBar component that allows me to display brief, informative messages to users. It supports different types, severities, and messages to suit various notification needs.
  
 **Props**
