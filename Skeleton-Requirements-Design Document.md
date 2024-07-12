@@ -1,40 +1,56 @@
 # Problem Statement 
 
-As a developer, I need a Skeleton component that allows me to display clear and effective visual feedback during data loading in my web applications. This Skeleton component should facilitate the integration of loading indicators in various situations, enhancing the user experience by providing a visual indication that content is loading.**
+As a developer I need a skeleton component that allows me to improve the user experience by providing visual feedback during data loading. 
+
+## Some of the key benefits are: 
+**Enhanced User Experience** – Skeleton can provide users with a clear indication that content is being loaded, reassuring them that the application is responsive and working. Using placeholders(skeleton) in the layout of the actual content helps them understand what to expect when the data loads.
+
+**Reduce Perceived Load Time** – Skeletons help users remain engaged with the application making it visually appealing even during data fetching. They also make the transition from loading state to displaying data seamless, creating a smoother user experience.
+
+### Improved Development Process
+**Design consistency** - Skeletons maintain the layout's structure during loading, helping to keep the interface stable and visually consistent. And can be used as placeholders during the development phase, allowing designers to see the expected layout even before the actual data is integrated.
+
+**Simplified State Management** - Skeletons provide a simple way to manage loading states without the need for custom loading indicators or spinners, reducing development time and effort 
 
 # Design
 
-Desing 1. 
-![image](https://github.com/user-attachments/assets/caad8f65-8153-4930-bb7d-2112b2a36a49)
+### Variants 
+![image](https://github.com/user-attachments/assets/281b8c8c-f608-4ac0-871e-9b015c3c645d)
+![image](https://github.com/user-attachments/assets/3ead4133-b534-4e86-88c5-510c3146b05d)
+![image](https://github.com/user-attachments/assets/61f784cd-388c-4649-b529-d1a003ff8c43)
+![image](https://github.com/user-attachments/assets/826d2bda-b64f-41bf-8cb2-18c5d62cef72)
 
+## Animations
+![image](https://github.com/user-attachments/assets/609d5098-162d-4b98-b190-d6e156ea94ff)
 
-Design 2.
-![image](https://github.com/user-attachments/assets/38d76952-2c57-4baf-acb2-896882173792)
+## Component
+![image](https://github.com/user-attachments/assets/b71fd3cd-edc3-41a5-a91e-f17fcaccac5e)
 
-Design 3.
-![image](https://github.com/user-attachments/assets/1315b1d2-d99e-45b5-8858-b73e56727bf5)
+## Inferring Dimensions 
+![image](https://github.com/user-attachments/assets/e4a65ab4-1b2f-4da7-9635-18deb86355a1)
 
 # Requirements
+Skeleton is a wrapper for [MUI Skeleton](https://mui.com/material-ui/react-skeleton/)
 
 The following are the properties to be exposed:
 
-* animation : "wave" | false
-* children: node
-* classes: object.
-* height: number
-* sx: 
-* variant: "circular"| "rectangular"|"rounded"| "text"
-* widht: number 
-* component: elementType
+* animation?: 'pulse' | 'wave' | 'false'
+* children?: React.ReactNode
+* classes?: object.
+* component?: string | React.ReactNode
+* height: number | string
+* sx?: object
+* variant?: 'circular' | 'rectangular' | 'rounded' | 'text' | string
+* width: number | string
 
-<Skeleton variant="circular" width={40} height={40} />
-
-<Skeleton animation="wave" />
-
-<Skeleton
-  sx={{ bgcolor: 'grey.900' }}
-  variant="rectangular"
-  width={210}
-  height={118}
-/>
-
+```
+<Skeleton 
+  animation='wave'
+  component='span'
+  height= 40
+  variant='rectangular'
+  width= '60%'
+>
+  {children}
+</Skeleton>
+```
