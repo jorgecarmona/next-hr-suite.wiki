@@ -26,7 +26,7 @@ As a developer, I need a Dialog component that allows me to display modal window
 *   content: React.ReactNode;
 *   actions: DialogAction[];"
 
-`` <Dialog open={open} onClose={onClose}>
+ <Dialog open={open} onClose={onClose}>
       <DialogTitle>{title}</DialogTitle>
       <DialogContent>{content}</DialogContent>
       <DialogActions>
@@ -40,4 +40,4 @@ As a developer, I need a Dialog component that allows me to display modal window
           </Button>
         ))}
       </DialogActions>
-    </Dialog>``
+    </Dialog>
