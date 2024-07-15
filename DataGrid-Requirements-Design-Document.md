@@ -1,5 +1,5 @@
 # Problem Statement
-As a developer, I need a Dialog component that allows me to display modal windows to users. It supports different types, severities, and messages to suit various interaction needs. The Dialog component can be used for critical information, user confirmations, or complex forms and floats above the UI to ensure user focus and interaction. The Dialog provides a flexible way to handle user input and feedback within an app's processes.
+As a developer, I need a DataGrid component that allows me to display and manage tabular data effectively. It supports various functionalities such as sorting, filtering and pagination to handle diverse data manipulation needs. The DataGrid component provides a flexible and user-friendly interface, making it easy for users to view and interact with large datasets within the application.
 
 ### Design
 ## **Alerts**
