@@ -29,3 +29,7 @@ As a developer I need a SnackBar component that allows me to display brief, info
   transient={true} 
   icon: {IconType.Add}
 />`
+
+### Coments
+
+Reviewed and approved
