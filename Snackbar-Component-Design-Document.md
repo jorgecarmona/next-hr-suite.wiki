@@ -27,5 +27,5 @@ As a developer I need a SnackBar component that allows me to display brief, info
   message="This is a success message" 
   duration={3000} 
   transient={true} 
-  icon: IconType.Add;
+  icon: {IconType.Add}
 />`
