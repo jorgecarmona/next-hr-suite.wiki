@@ -14,10 +14,18 @@ As a developer I need a SnackBar component that allows me to display brief, info
  
 **The following are the properties to be exposed:**
 
-* type: default | alert
-* severity: success | info | warning | error
-    > Default Value: info
-* message: string
-    > Default Value: ""
+  * type: 'default' | 'alert';
+  * severity?: 'success' | 'error' | 'warning' | 'info';
+  * message: string
+  * duration?: number;
+  * transient?: boolean;
+  * icon?: IconType;
 
-`<Snackbar type="alert" severity="success" message="This is snackbar"/>`
+`<Snackbar 
+  type="alert" 
+  severity="success" 
+  message="This is a success message" 
+  duration={3000} 
+  transient={true} 
+  icon: IconType.Add;
+/>`
