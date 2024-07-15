@@ -32,4 +32,4 @@ As a developer I need a SnackBar component that allows me to display brief, info
 
 ### Coments
 
-Reviewed and approved
+Reviewed and approved ✅
