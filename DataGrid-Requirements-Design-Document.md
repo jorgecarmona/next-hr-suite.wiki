@@ -17,6 +17,7 @@ As a developer, I need a DataGrid component that allows me to display and manage
  
 **The following are the properties to be exposed:**
 
+## Sorting
 *   field: string;
 *   operator: string;
 *   value: 'primary' | 'secondary' | 'default' | 'inherit';  open: boolean;
@@ -35,4 +36,10 @@ As a developer, I need a DataGrid component that allows me to display and manage
 />
 
 ```
+
+## Filtering
+
+
+
+## Pagination
 
