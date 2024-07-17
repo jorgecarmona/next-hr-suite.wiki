@@ -44,7 +44,7 @@ As a developer, I need a DataGrid component that allows me to display and manage
 ## Filtering
 * field: string; 
 * operator: string; 
-* value: 'primary' | 'secondary' | 'default' | 'inherit'; 
+* value: string; 
 * id: () => void; 
 * onFilterChange: (filters) => void; 
 
