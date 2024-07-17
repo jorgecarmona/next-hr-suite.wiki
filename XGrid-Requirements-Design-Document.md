@@ -29,7 +29,7 @@ As a developer, I need a DataGrid component that allows me to display and manage
 *   value: 'primary' | 'secondary' | 'default' | 'inherit';  open: boolean;
 *   id: () => void;
 ```
-<DataGrid
+<XGrid
   initialState={{
     sorting: {
       sortModel: [{ field: 'rating', sort: 'desc' }],
@@ -49,7 +49,7 @@ As a developer, I need a DataGrid component that allows me to display and manage
 * onFilterChange: (filters) => void; 
 
 ```
-<DataGrid
+<XGrid
   initialState={{
     filter: {
       filterModel: {
@@ -69,7 +69,7 @@ As a developer, I need a DataGrid component that allows me to display and manage
 * onPageChange: (page) => void; 
 * onRowsPerPageChange: (rows) => void; 
 ```
-<DataGridPremium
+<XGrid
   pagination
   rows={rows}
   columns={columns}
