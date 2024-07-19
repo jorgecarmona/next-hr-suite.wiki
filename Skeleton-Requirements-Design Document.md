@@ -43,6 +43,8 @@ The following are the properties to be exposed:
 * variant?: 'circular' | 'rectangular' | 'rounded' | 'text' | string
 * width: number | string
 
+/// ingenieros, el componente soporta Inferring dimensions?
+
 ```
 <Skeleton 
   animation='wave'
