@@ -8,7 +8,7 @@ Yes so that works as child of typography
 <Typography variant=‘h1’>  <Skeleton><skeleton/>
 <Typography/>
 
-listo ingeniero, siendo asi, quedaria aprobado, para que continues trabajando
+Sergio: listo ingeniero, siendo asi, quedaria aprobado, para que continues trabajando
 
 ==============================================================
 ### comments
