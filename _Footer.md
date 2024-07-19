@@ -9,5 +9,5 @@ Yes so that works as child of typography
 <Typography/>
 
 ==============================================================
-
-@Juana este componente de dialog se debe simplificar mas,(por ejemplo algo parecido al componente de card creo que es el de el ingeniero Napo) es un buen ejemplo.  Creo entender que el arquitecto no desea que sea exacto a mui porque quiere que por ahora sea mas simplificado.
+### comments
+@Juana este componente de dialog se debe simplificar mas,(por ejemplo algo parecido al componente de card creo que es el de el ingeniero Napo) es un buen ejemplo.  Creo entender que el arquitecto no desea que sea exacto a mui porque quiere que por ahora sea mas simplificado.===============================================================================================================================================================================================================================================================================
