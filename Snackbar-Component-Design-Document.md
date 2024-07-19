@@ -24,19 +24,19 @@ As a developer I need a SnackBar component that allows me to display brief, info
   * horizontal?: 'left' | 'center' | 'right';
   * open: boolean;
 
-`
-  <Snackbar
-        duration={3000}
-        message="This is a message"
-        onClose={() => setSnackbarOpen(false)}
-        open={snackbarOpen}
-        severity="error"
-        type="alert"
-        transient={true}
-        horizontal="left"
-        vertical="bottom"
-      />
-`
+``
+<Snackbar
+   duration={3000}
+   message="This is a message"
+   onClose={() => setSnackbarOpen(false)}
+   open={snackbarOpen}
+   severity="error"
+   type="alert"
+   transient={true}
+   horizontal="left"
+   vertical="bottom"
+   />
+``
 
 ### Coments
 
