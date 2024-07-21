@@ -17,19 +17,22 @@ As a developer, I need a Dialog component that allows me to display modal window
  
 **The following are the properties to be exposed:**
 
+*   type: string;
 *   label: string;
 *   title: string;
-*   buttonType?: ButtonType;
+*   buttonType?: string;
 *   open: boolean;
 *   onClose: () => void;
 *   content: React.ReactNode;
-*   actions: DialogAction[];"
-
+*   actions?: React.ReactNode;
+*   size?: string;
 
 ```   
 <Dialog open={open} onClose={onClose}>
       <DialogTitle>{title}</DialogTitle>
-      <DialogContent>{content}</DialogContent>
+      <DialogContent>
+         <DialogContentText>{content}</DialogContentText>
+      </DialogContent>
       <DialogActions>
         {actions.map((action, index) => (
           <Button
